@@ -80,7 +80,7 @@ Presenter: Emily Brown, PhD
 
 <br>
 
-## CVRC Bioinformatics Workshop Series 2021
+### CVRC Bioinformatics Workshop Series 2021
 
 **Basic Programming and Bioinformatics Analyses using R in Rstudio**  
   
