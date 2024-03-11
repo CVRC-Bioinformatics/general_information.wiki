@@ -23,11 +23,14 @@ _(Giannarelli Lab)_
 Bioinformatician  
 _(Schmidt Lab)_
 
+**Eric Johnson, PhD**  
+Biostatistics Consultant  
+  
   
 <br>
 <u>Past Members:</u>  
   
-**Emily Brown, PhD**
+**Emily Brown, PhD**  
 Senior Bioinformatician  
 _PPG: "Macrophage dysfunction in diabetes, obesity, and atherosclerosis"_  
 _(Moore Lab, Fisher Lab, Schmidt Lab)_
